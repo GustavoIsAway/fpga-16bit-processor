@@ -1,0 +1,260 @@
+$date
+   Mon Apr 13 22:54:52 2026
+$end
+
+$version
+  2024.2.0
+  $dumpfile ("waveform_datapath.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module tb_datapath $end
+$var reg 1 ! clk $end
+$var reg 16 " immed [15:0] $end
+$var reg 16 # dout [15:0] $end
+$var reg 2 $ Rf_sel [1:0] $end
+$var reg 4 % ula_op [3:0] $end
+$var reg 3 & Rd_sel [2:0] $end
+$var reg 1 ' Rd_wr $end
+$var reg 3 ( Rm_sel [2:0] $end
+$var reg 3 ) Rn_sel [2:0] $end
+$var reg 1 * rst $end
+$var wire 16 + datapath_rm [15:0] $end
+$var wire 16 , datapath_rn [15:0] $end
+$var wire 16 - datapath_rd [15:0] $end
+$scope module DUT $end
+$var wire 3 . Rd_sel [2:0] $end
+$var wire 2 / Rf_sel [1:0] $end
+$var wire 1 0 Rd_wr $end
+$var wire 3 1 Rm_sel [2:0] $end
+$var wire 3 2 Rn_sel [2:0] $end
+$var wire 16 3 dout [15:0] $end
+$var wire 16 4 immed [15:0] $end
+$var wire 4 5 ula_op [3:0] $end
+$var wire 1 6 clk $end
+$var wire 1 7 rst $end
+$var wire 16 8 Rm_out [15:0] $end
+$var wire 16 9 Rn_out [15:0] $end
+$var wire 16 : R0_out [15:0] $end
+$var wire 16 ; R1_out [15:0] $end
+$var wire 16 < R2_out [15:0] $end
+$var wire 16 = R3_out [15:0] $end
+$var wire 16 > R4_out [15:0] $end
+$var wire 16 ? R5_out [15:0] $end
+$var wire 16 @ R6_out [15:0] $end
+$var wire 16 A R7_out [15:0] $end
+$var wire 16 B R0_w [15:0] $end
+$var wire 16 C R1_w [15:0] $end
+$var wire 16 D R2_w [15:0] $end
+$var wire 16 E R3_w [15:0] $end
+$var wire 16 F R4_w [15:0] $end
+$var wire 16 G R5_w [15:0] $end
+$var wire 16 H R6_w [15:0] $end
+$var wire 16 I R7_w [15:0] $end
+$var wire 16 J saida_mux [15:0] $end
+$var wire 16 K ula_q_out [15:0] $end
+$var wire 16 L rf_rm_out [15:0] $end
+$var wire 16 M rf_rn_out [15:0] $end
+$scope module mux_rf $end
+$var wire 16 L I0 [15:0] $end
+$var wire 16 3 I1 [15:0] $end
+$var wire 16 4 I2 [15:0] $end
+$var wire 16 K I3 [15:0] $end
+$var wire 2 / sel [1:0] $end
+$var reg 16 N O0 [15:0] $end
+$upscope $end
+$scope module register_f $end
+$var wire 1 6 clk $end
+$var wire 1 7 rst $end
+$var wire 1 0 Rd_wr $end
+$var wire 3 . Rd_sel [2:0] $end
+$var wire 3 1 Rm_sel [2:0] $end
+$var wire 3 2 Rn_sel [2:0] $end
+$var wire 16 J Rd [15:0] $end
+$var wire 16 L Rm [15:0] $end
+$var wire 16 M Rn [15:0] $end
+$var wire 16 B R0 [15:0] $end
+$var wire 16 C R1 [15:0] $end
+$var wire 16 D R2 [15:0] $end
+$var wire 16 E R3 [15:0] $end
+$var wire 16 F R4 [15:0] $end
+$var wire 16 G R5 [15:0] $end
+$var wire 16 H R6 [15:0] $end
+$var wire 16 I R7 [15:0] $end
+$var integer 32 O i [31:0] $end
+$upscope $end
+$scope module _ula $end
+$var wire 16 L A [15:0] $end
+$var wire 16 M B [15:0] $end
+$var wire 4 5 op [3:0] $end
+$var reg 16 P Q [15:0] $end
+$var wire 32 Q s_mul [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+b0 "
+b0 #
+b0 $
+b0 %
+b0 &
+0'
+b0 (
+b0 )
+1*
+bz +
+bz ,
+bz -
+b0 .
+b0 /
+00
+b0 1
+b0 2
+b0 3
+b0 4
+b0 5
+06
+17
+bx 8
+bx 9
+bx :
+bx ;
+bx <
+bx =
+bx >
+bx ?
+bx @
+bx A
+bx B
+bx C
+bx D
+bx E
+bx F
+bx G
+bx H
+bx I
+bx J
+b0 K
+bx L
+bx M
+bx N
+bx O
+b0 P
+bx Q
+$end
+
+#5000
+1!
+16
+b0 8
+b0 9
+b0 :
+b0 ;
+b0 <
+b0 =
+b0 >
+b0 ?
+b0 @
+b0 A
+b0 B
+b0 C
+b0 D
+b0 E
+b0 F
+b0 G
+b0 H
+b0 I
+b0 J
+b0 L
+b0 M
+b0 N
+b1000 O
+b0 Q
+
+#6000
+0*
+07
+
+#10000
+0!
+b11 "
+b10 $
+1'
+b10 /
+10
+b11 4
+06
+b11 J
+b11 N
+
+#15000
+1!
+16
+b11 8
+b11 9
+b11 :
+b11 B
+b11 L
+b11 M
+b1001 Q
+
+#20000
+0!
+b1000 "
+b1 &
+b1 .
+b1000 4
+06
+b1000 J
+b1000 N
+
+#25000
+1!
+16
+b1000 ;
+b1000 C
+
+#30000
+0!
+b11 $
+b100 %
+b10 &
+b1 )
+b10 .
+b11 /
+b1 2
+b100 5
+06
+b1000 9
+b1011 J
+b1011 K
+b1000 M
+b1011 N
+b1011 P
+b11000 Q
+
+#35000
+1!
+16
+b1011 <
+b1011 D
+
+#36000
+0'
+b10 (
+00
+b10 1
+b1011 8
+b10011 J
+b10011 K
+b1011 L
+b10011 N
+b10011 P
+b1011000 Q

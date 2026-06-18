@@ -1,0 +1,1113 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Tue Jun  2 16:46:27 2026
+| Host         : haumea running 64-bit Debian GNU/Linux 13 (trixie)
+| Command      : report_control_sets -verbose -file soc_control_sets_placed.rpt
+| Design       : soc
+| Device       : xc7z010
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |  1035 |
+|    Minimum number of control sets                        |  1035 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |  1052 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |  1035 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |  1024 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     8 |
+| >= 16              |     2 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |               9 |            3 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |            3584 |         1326 |
+| Yes          | No                    | Yes                    |              43 |           14 |
+| Yes          | Yes                   | No                     |            3696 |          890 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------------------------------------+----------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |                Enable Signal                |               Set/Reset Signal               | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+---------------------------------------------+----------------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_688  | soc_control_unity/FSM_onehot_ps_reg[9]_689   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_696  | soc_control_unity/FSM_onehot_ps_reg[9]_697   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_696  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_694  | soc_control_unity/FSM_onehot_ps_reg[9]_695   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_694  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_692  | soc_control_unity/FSM_onehot_ps_reg[9]_693   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_692  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_690  | soc_control_unity/FSM_onehot_ps_reg[9]_691   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_690  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_698  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_688  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_686  | soc_control_unity/FSM_onehot_ps_reg[9]_687   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_686  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_684  | soc_control_unity/FSM_onehot_ps_reg[9]_685   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_684  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_682  | soc_control_unity/FSM_onehot_ps_reg[9]_683   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_682  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_680  | soc_control_unity/FSM_onehot_ps_reg[9]_681   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_698  | soc_control_unity/FSM_onehot_ps_reg[9]_699   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_7    |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_7    | soc_control_unity/FSM_onehot_ps_reg[9]_17    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_70   |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_70   | soc_control_unity/FSM_onehot_ps_reg[9]_71    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_700  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_700  | soc_control_unity/FSM_onehot_ps_reg[9]_701   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_702  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_702  | soc_control_unity/FSM_onehot_ps_reg[9]_703   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_704  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_704  | soc_control_unity/FSM_onehot_ps_reg[9]_705   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_706  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_706  | soc_control_unity/FSM_onehot_ps_reg[9]_707   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_708  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_708  | soc_control_unity/FSM_onehot_ps_reg[9]_709   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_666  | soc_control_unity/FSM_onehot_ps_reg[9]_667   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_654  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_654  | soc_control_unity/FSM_onehot_ps_reg[9]_655   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_656  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_656  | soc_control_unity/FSM_onehot_ps_reg[9]_657   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_658  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_658  | soc_control_unity/FSM_onehot_ps_reg[9]_659   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_66   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_66   | soc_control_unity/FSM_onehot_ps_reg[9]_67    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_660  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_660  | soc_control_unity/FSM_onehot_ps_reg[9]_661   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_662  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_662  | soc_control_unity/FSM_onehot_ps_reg[9]_663   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_664  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_664  | soc_control_unity/FSM_onehot_ps_reg[9]_665   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_666  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_710  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_668  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_668  | soc_control_unity/FSM_onehot_ps_reg[9]_669   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_670  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_670  | soc_control_unity/FSM_onehot_ps_reg[9]_671   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_672  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_672  | soc_control_unity/FSM_onehot_ps_reg[9]_673   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_674  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_674  | soc_control_unity/FSM_onehot_ps_reg[9]_675   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_676  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_676  | soc_control_unity/FSM_onehot_ps_reg[9]_677   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_678  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_678  | soc_control_unity/FSM_onehot_ps_reg[9]_679   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_68   |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_68   | soc_control_unity/FSM_onehot_ps_reg[9]_69    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_680  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_746  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_754  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_752  | soc_control_unity/FSM_onehot_ps_reg[9]_753   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_752  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_750  | soc_control_unity/FSM_onehot_ps_reg[9]_751   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_750  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_748  | soc_control_unity/FSM_onehot_ps_reg[9]_749   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_748  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_746  | soc_control_unity/FSM_onehot_ps_reg[9]_747   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_754  | soc_control_unity/FSM_onehot_ps_reg[9]_755   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_744  | soc_control_unity/FSM_onehot_ps_reg[9]_745   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_744  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_742  | soc_control_unity/FSM_onehot_ps_reg[9]_743   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_742  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_740  | soc_control_unity/FSM_onehot_ps_reg[9]_741   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_740  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_74   | soc_control_unity/FSM_onehot_ps_reg[9]_75    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_74   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_756  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_756  | soc_control_unity/FSM_onehot_ps_reg[9]_757   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_758  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_758  | soc_control_unity/FSM_onehot_ps_reg[9]_759   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_76   |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_76   | soc_control_unity/FSM_onehot_ps_reg[9]_77    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_760  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_760  | soc_control_unity/FSM_onehot_ps_reg[9]_761   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_762  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_762  | soc_control_unity/FSM_onehot_ps_reg[9]_763   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_764  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_764  | soc_control_unity/FSM_onehot_ps_reg[9]_765   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_766  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_766  | soc_control_unity/FSM_onehot_ps_reg[9]_767   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_768  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_724  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_710  | soc_control_unity/FSM_onehot_ps_reg[9]_711   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_712  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_712  | soc_control_unity/FSM_onehot_ps_reg[9]_713   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_714  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_714  | soc_control_unity/FSM_onehot_ps_reg[9]_715   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_716  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_716  | soc_control_unity/FSM_onehot_ps_reg[9]_717   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_718  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_718  | soc_control_unity/FSM_onehot_ps_reg[9]_719   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_72   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_72   | soc_control_unity/FSM_onehot_ps_reg[9]_73    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_720  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_720  | soc_control_unity/FSM_onehot_ps_reg[9]_721   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_722  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_722  | soc_control_unity/FSM_onehot_ps_reg[9]_723   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_652  | soc_control_unity/FSM_onehot_ps_reg[9]_653   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_724  | soc_control_unity/FSM_onehot_ps_reg[9]_725   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_726  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_726  | soc_control_unity/FSM_onehot_ps_reg[9]_727   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_728  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_728  | soc_control_unity/FSM_onehot_ps_reg[9]_729   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_730  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_730  | soc_control_unity/FSM_onehot_ps_reg[9]_731   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_732  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_732  | soc_control_unity/FSM_onehot_ps_reg[9]_733   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_734  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_734  | soc_control_unity/FSM_onehot_ps_reg[9]_735   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_736  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_736  | soc_control_unity/FSM_onehot_ps_reg[9]_737   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_738  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_738  | soc_control_unity/FSM_onehot_ps_reg[9]_739   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_574  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_580  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_58   | soc_control_unity/FSM_onehot_ps_reg[9]_59    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_58   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_578  | soc_control_unity/FSM_onehot_ps_reg[9]_579   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_578  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_576  | soc_control_unity/FSM_onehot_ps_reg[9]_577   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_576  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_574  | soc_control_unity/FSM_onehot_ps_reg[9]_575   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_580  | soc_control_unity/FSM_onehot_ps_reg[9]_581   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_572  | soc_control_unity/FSM_onehot_ps_reg[9]_573   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_572  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_570  | soc_control_unity/FSM_onehot_ps_reg[9]_571   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_570  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_568  | soc_control_unity/FSM_onehot_ps_reg[9]_569   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_568  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_566  | soc_control_unity/FSM_onehot_ps_reg[9]_567   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_566  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_582  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_582  | soc_control_unity/FSM_onehot_ps_reg[9]_583   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_584  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_584  | soc_control_unity/FSM_onehot_ps_reg[9]_585   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_586  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_586  | soc_control_unity/FSM_onehot_ps_reg[9]_587   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_588  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_588  | soc_control_unity/FSM_onehot_ps_reg[9]_589   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_590  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_590  | soc_control_unity/FSM_onehot_ps_reg[9]_591   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_592  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_592  | soc_control_unity/FSM_onehot_ps_reg[9]_593   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_594  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_594  | soc_control_unity/FSM_onehot_ps_reg[9]_595   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_596  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_552  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_538  | soc_control_unity/FSM_onehot_ps_reg[9]_539   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_54   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_54   | soc_control_unity/FSM_onehot_ps_reg[9]_55    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_540  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_540  | soc_control_unity/FSM_onehot_ps_reg[9]_541   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_542  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_542  | soc_control_unity/FSM_onehot_ps_reg[9]_543   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_544  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_544  | soc_control_unity/FSM_onehot_ps_reg[9]_545   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_546  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_546  | soc_control_unity/FSM_onehot_ps_reg[9]_547   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_548  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_548  | soc_control_unity/FSM_onehot_ps_reg[9]_549   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_550  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_550  | soc_control_unity/FSM_onehot_ps_reg[9]_551   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_596  | soc_control_unity/FSM_onehot_ps_reg[9]_597   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_552  | soc_control_unity/FSM_onehot_ps_reg[9]_553   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_554  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_554  | soc_control_unity/FSM_onehot_ps_reg[9]_555   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_556  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_556  | soc_control_unity/FSM_onehot_ps_reg[9]_557   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_558  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_558  | soc_control_unity/FSM_onehot_ps_reg[9]_559   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_56   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_56   | soc_control_unity/FSM_onehot_ps_reg[9]_57    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_560  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_560  | soc_control_unity/FSM_onehot_ps_reg[9]_561   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_562  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_562  | soc_control_unity/FSM_onehot_ps_reg[9]_563   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_564  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_564  | soc_control_unity/FSM_onehot_ps_reg[9]_565   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_638  | soc_control_unity/FSM_onehot_ps_reg[9]_639   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_624  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_624  | soc_control_unity/FSM_onehot_ps_reg[9]_625   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_626  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_626  | soc_control_unity/FSM_onehot_ps_reg[9]_627   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_628  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_628  | soc_control_unity/FSM_onehot_ps_reg[9]_629   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_630  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_630  | soc_control_unity/FSM_onehot_ps_reg[9]_631   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_632  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_632  | soc_control_unity/FSM_onehot_ps_reg[9]_633   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_634  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_634  | soc_control_unity/FSM_onehot_ps_reg[9]_635   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_636  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_636  | soc_control_unity/FSM_onehot_ps_reg[9]_637   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_638  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_622  | soc_control_unity/FSM_onehot_ps_reg[9]_623   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_64   |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_64   | soc_control_unity/FSM_onehot_ps_reg[9]_65    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_640  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_640  | soc_control_unity/FSM_onehot_ps_reg[9]_641   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_642  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_642  | soc_control_unity/FSM_onehot_ps_reg[9]_643   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_644  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_644  | soc_control_unity/FSM_onehot_ps_reg[9]_645   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_646  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_646  | soc_control_unity/FSM_onehot_ps_reg[9]_647   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_648  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_648  | soc_control_unity/FSM_onehot_ps_reg[9]_649   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_650  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_650  | soc_control_unity/FSM_onehot_ps_reg[9]_651   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_652  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_608  | soc_control_unity/FSM_onehot_ps_reg[9]_609   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_598  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_598  | soc_control_unity/FSM_onehot_ps_reg[9]_599   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_6    |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_6    | soc_control_unity/FSM_onehot_ps_reg[9]_16    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_60   |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_60   | soc_control_unity/FSM_onehot_ps_reg[9]_61    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_600  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_600  | soc_control_unity/FSM_onehot_ps_reg[9]_601   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_602  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_602  | soc_control_unity/FSM_onehot_ps_reg[9]_603   |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_604  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_604  | soc_control_unity/FSM_onehot_ps_reg[9]_605   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_606  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_606  | soc_control_unity/FSM_onehot_ps_reg[9]_607   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_608  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_768  | soc_control_unity/FSM_onehot_ps_reg[9]_769   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_610  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_610  | soc_control_unity/FSM_onehot_ps_reg[9]_611   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_612  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_612  | soc_control_unity/FSM_onehot_ps_reg[9]_613   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_614  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_614  | soc_control_unity/FSM_onehot_ps_reg[9]_615   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_616  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_616  | soc_control_unity/FSM_onehot_ps_reg[9]_617   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_618  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_618  | soc_control_unity/FSM_onehot_ps_reg[9]_619   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_62   |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_62   | soc_control_unity/FSM_onehot_ps_reg[9]_63    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_620  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_620  | soc_control_unity/FSM_onehot_ps_reg[9]_621   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_622  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_92   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_927  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_925  | soc_control_unity/FSM_onehot_ps_reg[9]_926   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_925  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_923  | soc_control_unity/FSM_onehot_ps_reg[9]_924   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_923  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_921  | soc_control_unity/FSM_onehot_ps_reg[9]_922   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_921  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_92   | soc_control_unity/FSM_onehot_ps_reg[9]_93    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_927  | soc_control_unity/FSM_onehot_ps_reg[9]_928   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_919  | soc_control_unity/FSM_onehot_ps_reg[9]_920   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_919  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_917  | soc_control_unity/FSM_onehot_ps_reg[9]_918   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_917  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_915  | soc_control_unity/FSM_onehot_ps_reg[9]_916   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_915  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_913  | soc_control_unity/FSM_onehot_ps_reg[9]_914   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_913  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_929  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_929  | soc_control_unity/FSM_onehot_ps_reg[9]_930   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_931  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_931  | soc_control_unity/FSM_onehot_ps_reg[9]_932   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_933  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_933  | soc_control_unity/FSM_onehot_ps_reg[9]_934   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_935  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_935  | soc_control_unity/FSM_onehot_ps_reg[9]_936   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_937  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_937  | soc_control_unity/FSM_onehot_ps_reg[9]_938   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_939  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_939  | soc_control_unity/FSM_onehot_ps_reg[9]_940   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_94   |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_94   | soc_control_unity/FSM_onehot_ps_reg[9]_95    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_941  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_9    |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_884  | soc_control_unity/FSM_onehot_ps_reg[9]_885   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_886  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_886  | soc_control_unity/FSM_onehot_ps_reg[9]_887   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_888  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_888  | soc_control_unity/FSM_onehot_ps_reg[9]_889   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_890  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_890  | soc_control_unity/FSM_onehot_ps_reg[9]_891   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_892  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_892  | soc_control_unity/FSM_onehot_ps_reg[9]_893   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_894  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_894  | soc_control_unity/FSM_onehot_ps_reg[9]_895   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_896  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_896  | soc_control_unity/FSM_onehot_ps_reg[9]_897   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_898  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_898  | soc_control_unity/FSM_onehot_ps_reg[9]_899   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_941  | soc_control_unity/FSM_onehot_ps_reg[9]_942   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_9    | soc_control_unity/fsm/FSM_onehot_ps_reg[9]_3 |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_90   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_90   | soc_control_unity/FSM_onehot_ps_reg[9]_91    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_900  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_900  | soc_control_unity/FSM_onehot_ps_reg[9]_901   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_902  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_902  | soc_control_unity/FSM_onehot_ps_reg[9]_903   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_904  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_904  | soc_control_unity/FSM_onehot_ps_reg[9]_905   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_906  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_906  | soc_control_unity/FSM_onehot_ps_reg[9]_907   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_908  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_908  | soc_control_unity/FSM_onehot_ps_reg[9]_909   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_910  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_910  | soc_control_unity/FSM_onehot_ps_reg[9]_911   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_979  | soc_control_unity/FSM_onehot_ps_reg[9]_980   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_985  | soc_control_unity/FSM_onehot_ps_reg[9]_986   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_985  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_983  | soc_control_unity/FSM_onehot_ps_reg[9]_984   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_983  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_981  | soc_control_unity/FSM_onehot_ps_reg[9]_982   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_981  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_98   | soc_control_unity/FSM_onehot_ps_reg[9]_99    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_98   |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_987  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_979  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_977  | soc_control_unity/FSM_onehot_ps_reg[9]_978   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_977  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_975  | soc_control_unity/FSM_onehot_ps_reg[9]_976   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_975  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_973  | soc_control_unity/FSM_onehot_ps_reg[9]_974   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_973  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_971  | soc_control_unity/FSM_onehot_ps_reg[9]_972   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_987  | soc_control_unity/FSM_onehot_ps_reg[9]_988   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_989  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_989  | soc_control_unity/FSM_onehot_ps_reg[9]_990   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_991  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_991  | soc_control_unity/FSM_onehot_ps_reg[9]_992   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_993  |                                              |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_993  | soc_control_unity/FSM_onehot_ps_reg[9]_994   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_995  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_995  | soc_control_unity/FSM_onehot_ps_reg[9]_996   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_997  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_997  | soc_control_unity/FSM_onehot_ps_reg[9]_998   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_999  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_999  | soc_control_unity/FSM_onehot_ps_reg[9]_1000  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/memory                    |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/memory                    | soc_control_unity/FSM_onehot_ps_reg[9]_912   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_957  | soc_control_unity/FSM_onehot_ps_reg[9]_958   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_943  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_943  | soc_control_unity/FSM_onehot_ps_reg[9]_944   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_945  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_945  | soc_control_unity/FSM_onehot_ps_reg[9]_946   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_947  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_947  | soc_control_unity/FSM_onehot_ps_reg[9]_948   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_949  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_949  | soc_control_unity/FSM_onehot_ps_reg[9]_950   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_951  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_951  | soc_control_unity/FSM_onehot_ps_reg[9]_952   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_953  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_953  | soc_control_unity/FSM_onehot_ps_reg[9]_954   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_955  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_955  | soc_control_unity/FSM_onehot_ps_reg[9]_956   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_957  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_884  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_959  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_959  | soc_control_unity/FSM_onehot_ps_reg[9]_960   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_96   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_96   | soc_control_unity/FSM_onehot_ps_reg[9]_97    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_961  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_961  | soc_control_unity/FSM_onehot_ps_reg[9]_962   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_963  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_963  | soc_control_unity/FSM_onehot_ps_reg[9]_964   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_965  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_965  | soc_control_unity/FSM_onehot_ps_reg[9]_966   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_967  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_967  | soc_control_unity/FSM_onehot_ps_reg[9]_968   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_969  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_969  | soc_control_unity/FSM_onehot_ps_reg[9]_970   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_971  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_802  | soc_control_unity/FSM_onehot_ps_reg[9]_803   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_810  | soc_control_unity/FSM_onehot_ps_reg[9]_811   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_810  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_808  | soc_control_unity/FSM_onehot_ps_reg[9]_809   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_808  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_806  | soc_control_unity/FSM_onehot_ps_reg[9]_807   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_806  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_804  | soc_control_unity/FSM_onehot_ps_reg[9]_805   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_804  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_812  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_802  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_800  | soc_control_unity/FSM_onehot_ps_reg[9]_801   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_800  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_80   | soc_control_unity/FSM_onehot_ps_reg[9]_81    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_80   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_8    | soc_control_unity/fsm/FSM_onehot_ps_reg[9]_0 |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_8    |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_798  | soc_control_unity/FSM_onehot_ps_reg[9]_799   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_812  | soc_control_unity/FSM_onehot_ps_reg[9]_813   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_814  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_814  | soc_control_unity/FSM_onehot_ps_reg[9]_815   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_816  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_816  | soc_control_unity/FSM_onehot_ps_reg[9]_817   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_818  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_818  | soc_control_unity/FSM_onehot_ps_reg[9]_819   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_82   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_82   | soc_control_unity/FSM_onehot_ps_reg[9]_83    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_820  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_820  | soc_control_unity/FSM_onehot_ps_reg[9]_821   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_822  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_822  | soc_control_unity/FSM_onehot_ps_reg[9]_823   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_824  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_824  | soc_control_unity/FSM_onehot_ps_reg[9]_825   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_782  | soc_control_unity/FSM_onehot_ps_reg[9]_783   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_770  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_770  | soc_control_unity/FSM_onehot_ps_reg[9]_771   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_772  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_772  | soc_control_unity/FSM_onehot_ps_reg[9]_773   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_774  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_774  | soc_control_unity/FSM_onehot_ps_reg[9]_775   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_776  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_776  | soc_control_unity/FSM_onehot_ps_reg[9]_777   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_778  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_778  | soc_control_unity/FSM_onehot_ps_reg[9]_779   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_78   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_78   | soc_control_unity/FSM_onehot_ps_reg[9]_79    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_780  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_780  | soc_control_unity/FSM_onehot_ps_reg[9]_781   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_782  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_826  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_784  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_784  | soc_control_unity/FSM_onehot_ps_reg[9]_785   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_786  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_786  | soc_control_unity/FSM_onehot_ps_reg[9]_787   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_788  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_788  | soc_control_unity/FSM_onehot_ps_reg[9]_789   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_790  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_790  | soc_control_unity/FSM_onehot_ps_reg[9]_791   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_792  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_792  | soc_control_unity/FSM_onehot_ps_reg[9]_793   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_794  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_794  | soc_control_unity/FSM_onehot_ps_reg[9]_795   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_796  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_796  | soc_control_unity/FSM_onehot_ps_reg[9]_797   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_798  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_870  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_856  | soc_control_unity/FSM_onehot_ps_reg[9]_857   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_858  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_858  | soc_control_unity/FSM_onehot_ps_reg[9]_859   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_86   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_86   | soc_control_unity/FSM_onehot_ps_reg[9]_87    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_860  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_860  | soc_control_unity/FSM_onehot_ps_reg[9]_861   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_862  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_862  | soc_control_unity/FSM_onehot_ps_reg[9]_863   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_864  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_864  | soc_control_unity/FSM_onehot_ps_reg[9]_865   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_866  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_866  | soc_control_unity/FSM_onehot_ps_reg[9]_867   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_868  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_868  | soc_control_unity/FSM_onehot_ps_reg[9]_869   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_856  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_870  | soc_control_unity/FSM_onehot_ps_reg[9]_871   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_872  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_872  | soc_control_unity/FSM_onehot_ps_reg[9]_873   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_874  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_874  | soc_control_unity/FSM_onehot_ps_reg[9]_875   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_876  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_876  | soc_control_unity/FSM_onehot_ps_reg[9]_877   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_878  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_878  | soc_control_unity/FSM_onehot_ps_reg[9]_879   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_88   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_88   | soc_control_unity/FSM_onehot_ps_reg[9]_89    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_880  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_880  | soc_control_unity/FSM_onehot_ps_reg[9]_881   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_882  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_882  | soc_control_unity/FSM_onehot_ps_reg[9]_883   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_840  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_826  | soc_control_unity/FSM_onehot_ps_reg[9]_827   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_828  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_828  | soc_control_unity/FSM_onehot_ps_reg[9]_829   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_830  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_830  | soc_control_unity/FSM_onehot_ps_reg[9]_831   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_832  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_832  | soc_control_unity/FSM_onehot_ps_reg[9]_833   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_834  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_834  | soc_control_unity/FSM_onehot_ps_reg[9]_835   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_836  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_836  | soc_control_unity/FSM_onehot_ps_reg[9]_837   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_838  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_838  | soc_control_unity/FSM_onehot_ps_reg[9]_839   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_84   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_84   | soc_control_unity/FSM_onehot_ps_reg[9]_85    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_538  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_840  | soc_control_unity/FSM_onehot_ps_reg[9]_841   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_842  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_842  | soc_control_unity/FSM_onehot_ps_reg[9]_843   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_844  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_844  | soc_control_unity/FSM_onehot_ps_reg[9]_845   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_846  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_846  | soc_control_unity/FSM_onehot_ps_reg[9]_847   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_848  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_848  | soc_control_unity/FSM_onehot_ps_reg[9]_849   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_850  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_850  | soc_control_unity/FSM_onehot_ps_reg[9]_851   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_852  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_852  | soc_control_unity/FSM_onehot_ps_reg[9]_853   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_854  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_854  | soc_control_unity/FSM_onehot_ps_reg[9]_855   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_240  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_226  | soc_control_unity/FSM_onehot_ps_reg[9]_227   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_228  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_228  | soc_control_unity/FSM_onehot_ps_reg[9]_229   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_230  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_230  | soc_control_unity/FSM_onehot_ps_reg[9]_231   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_232  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_232  | soc_control_unity/FSM_onehot_ps_reg[9]_233   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_234  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_234  | soc_control_unity/FSM_onehot_ps_reg[9]_235   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_236  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_236  | soc_control_unity/FSM_onehot_ps_reg[9]_237   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_238  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_238  | soc_control_unity/FSM_onehot_ps_reg[9]_239   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_24   |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_24   | soc_control_unity/FSM_onehot_ps_reg[9]_25    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_226  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_240  | soc_control_unity/FSM_onehot_ps_reg[9]_241   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_242  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_242  | soc_control_unity/FSM_onehot_ps_reg[9]_243   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_244  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_244  | soc_control_unity/FSM_onehot_ps_reg[9]_245   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_246  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_246  | soc_control_unity/FSM_onehot_ps_reg[9]_247   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_248  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_248  | soc_control_unity/FSM_onehot_ps_reg[9]_249   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_250  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_250  | soc_control_unity/FSM_onehot_ps_reg[9]_251   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_252  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_252  | soc_control_unity/FSM_onehot_ps_reg[9]_253   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_254  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_254  | soc_control_unity/FSM_onehot_ps_reg[9]_255   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_212  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_198  | soc_control_unity/FSM_onehot_ps_reg[9]_199   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_2    |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_2    | soc_control_unity/FSM_onehot_ps_reg[9]_21    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_200  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_200  | soc_control_unity/FSM_onehot_ps_reg[9]_201   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_202  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_202  | soc_control_unity/FSM_onehot_ps_reg[9]_203   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_204  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_204  | soc_control_unity/FSM_onehot_ps_reg[9]_205   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_206  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_206  | soc_control_unity/FSM_onehot_ps_reg[9]_207   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_208  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_208  | soc_control_unity/FSM_onehot_ps_reg[9]_209   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_210  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_210  | soc_control_unity/FSM_onehot_ps_reg[9]_211   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_256  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_212  | soc_control_unity/FSM_onehot_ps_reg[9]_213   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_214  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_214  | soc_control_unity/FSM_onehot_ps_reg[9]_215   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_216  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_216  | soc_control_unity/FSM_onehot_ps_reg[9]_217   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_218  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_218  | soc_control_unity/FSM_onehot_ps_reg[9]_219   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_22   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_22   | soc_control_unity/FSM_onehot_ps_reg[9]_23    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_220  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_220  | soc_control_unity/FSM_onehot_ps_reg[9]_221   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_222  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_222  | soc_control_unity/FSM_onehot_ps_reg[9]_223   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_224  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_224  | soc_control_unity/FSM_onehot_ps_reg[9]_225   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_298  | soc_control_unity/FSM_onehot_ps_reg[9]_299   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_284  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_284  | soc_control_unity/FSM_onehot_ps_reg[9]_285   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_286  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_286  | soc_control_unity/FSM_onehot_ps_reg[9]_287   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_288  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_288  | soc_control_unity/FSM_onehot_ps_reg[9]_289   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_290  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_290  | soc_control_unity/FSM_onehot_ps_reg[9]_291   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_292  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_292  | soc_control_unity/FSM_onehot_ps_reg[9]_293   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_294  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_294  | soc_control_unity/FSM_onehot_ps_reg[9]_295   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_296  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_296  | soc_control_unity/FSM_onehot_ps_reg[9]_297   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_298  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_282  | soc_control_unity/FSM_onehot_ps_reg[9]_283   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_3    |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_3    | soc_control_unity/FSM_onehot_ps_reg[9]_13    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_30   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_30   | soc_control_unity/FSM_onehot_ps_reg[9]_31    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_300  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_300  | soc_control_unity/FSM_onehot_ps_reg[9]_301   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_302  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_302  | soc_control_unity/FSM_onehot_ps_reg[9]_303   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_304  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_304  | soc_control_unity/FSM_onehot_ps_reg[9]_305   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_306  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_306  | soc_control_unity/FSM_onehot_ps_reg[9]_307   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_308  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_308  | soc_control_unity/FSM_onehot_ps_reg[9]_309   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_310  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_270  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_256  | soc_control_unity/FSM_onehot_ps_reg[9]_257   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_258  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_258  | soc_control_unity/FSM_onehot_ps_reg[9]_259   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_26   |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_26   | soc_control_unity/FSM_onehot_ps_reg[9]_27    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_260  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_260  | soc_control_unity/FSM_onehot_ps_reg[9]_261   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_262  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_262  | soc_control_unity/FSM_onehot_ps_reg[9]_263   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_264  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_264  | soc_control_unity/FSM_onehot_ps_reg[9]_265   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_266  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_266  | soc_control_unity/FSM_onehot_ps_reg[9]_267   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_268  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_268  | soc_control_unity/FSM_onehot_ps_reg[9]_269   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_198  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_270  | soc_control_unity/FSM_onehot_ps_reg[9]_271   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_272  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_272  | soc_control_unity/FSM_onehot_ps_reg[9]_273   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_274  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_274  | soc_control_unity/FSM_onehot_ps_reg[9]_275   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_276  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_276  | soc_control_unity/FSM_onehot_ps_reg[9]_277   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_278  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_278  | soc_control_unity/FSM_onehot_ps_reg[9]_279   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_28   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_28   | soc_control_unity/FSM_onehot_ps_reg[9]_29    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_280  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_280  | soc_control_unity/FSM_onehot_ps_reg[9]_281   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_282  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_118  | soc_control_unity/FSM_onehot_ps_reg[9]_119   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_104  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_104  | soc_control_unity/FSM_onehot_ps_reg[9]_105   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_106  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_106  | soc_control_unity/FSM_onehot_ps_reg[9]_107   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_108  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_108  | soc_control_unity/FSM_onehot_ps_reg[9]_109   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_110  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_110  | soc_control_unity/FSM_onehot_ps_reg[9]_111   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_112  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_112  | soc_control_unity/FSM_onehot_ps_reg[9]_113   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_114  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_114  | soc_control_unity/FSM_onehot_ps_reg[9]_115   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_116  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_116  | soc_control_unity/FSM_onehot_ps_reg[9]_117   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_118  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1025 | soc_control_unity/FSM_onehot_ps_reg[9]_1026  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_120  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_120  | soc_control_unity/FSM_onehot_ps_reg[9]_121   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_122  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_122  | soc_control_unity/FSM_onehot_ps_reg[9]_123   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_124  |                                              |                7 |              7 |         1.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_124  | soc_control_unity/FSM_onehot_ps_reg[9]_125   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_126  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_126  | soc_control_unity/FSM_onehot_ps_reg[9]_127   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_128  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_128  | soc_control_unity/FSM_onehot_ps_reg[9]_129   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_130  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_130  | soc_control_unity/FSM_onehot_ps_reg[9]_131   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_132  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_132  | soc_control_unity/FSM_onehot_ps_reg[9]_133   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_134  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1011 | soc_control_unity/FSM_onehot_ps_reg[9]_1012  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_10   |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_10   | soc_control_unity/FSM_onehot_ps_reg[9]_20    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_100  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_100  | soc_control_unity/FSM_onehot_ps_reg[9]_101   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1001 |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1001 | soc_control_unity/FSM_onehot_ps_reg[9]_1002  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1003 |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1003 | soc_control_unity/FSM_onehot_ps_reg[9]_1004  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1005 |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1005 | soc_control_unity/FSM_onehot_ps_reg[9]_1006  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1007 |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1007 | soc_control_unity/FSM_onehot_ps_reg[9]_1008  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1009 |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1009 | soc_control_unity/FSM_onehot_ps_reg[9]_1010  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1011 |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_134  | soc_control_unity/FSM_onehot_ps_reg[9]_135   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1013 |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1013 | soc_control_unity/FSM_onehot_ps_reg[9]_1014  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1015 |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1015 | soc_control_unity/FSM_onehot_ps_reg[9]_1016  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1017 |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1017 | soc_control_unity/FSM_onehot_ps_reg[9]_1018  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1019 |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1019 | soc_control_unity/FSM_onehot_ps_reg[9]_1020  |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_102  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_102  | soc_control_unity/FSM_onehot_ps_reg[9]_103   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1021 |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1021 | soc_control_unity/FSM_onehot_ps_reg[9]_1022  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1023 |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1023 | soc_control_unity/FSM_onehot_ps_reg[9]_1024  |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_1025 |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_182  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_166  | soc_control_unity/FSM_onehot_ps_reg[9]_167   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_168  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_168  | soc_control_unity/FSM_onehot_ps_reg[9]_169   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_170  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_170  | soc_control_unity/FSM_onehot_ps_reg[9]_171   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_172  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_172  | soc_control_unity/FSM_onehot_ps_reg[9]_173   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_174  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_174  | soc_control_unity/FSM_onehot_ps_reg[9]_175   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_176  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_176  | soc_control_unity/FSM_onehot_ps_reg[9]_177   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_178  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_178  | soc_control_unity/FSM_onehot_ps_reg[9]_179   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_180  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_180  | soc_control_unity/FSM_onehot_ps_reg[9]_181   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_166  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_182  | soc_control_unity/FSM_onehot_ps_reg[9]_183   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_184  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_184  | soc_control_unity/FSM_onehot_ps_reg[9]_185   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_186  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_186  | soc_control_unity/FSM_onehot_ps_reg[9]_187   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_188  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_188  | soc_control_unity/FSM_onehot_ps_reg[9]_189   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_190  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_190  | soc_control_unity/FSM_onehot_ps_reg[9]_191   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_192  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_192  | soc_control_unity/FSM_onehot_ps_reg[9]_193   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_194  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_194  | soc_control_unity/FSM_onehot_ps_reg[9]_195   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_196  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_196  | soc_control_unity/FSM_onehot_ps_reg[9]_197   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_150  | soc_control_unity/FSM_onehot_ps_reg[9]_151   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_136  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_136  | soc_control_unity/FSM_onehot_ps_reg[9]_137   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_138  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_138  | soc_control_unity/FSM_onehot_ps_reg[9]_139   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_140  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_140  | soc_control_unity/FSM_onehot_ps_reg[9]_141   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_142  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_142  | soc_control_unity/FSM_onehot_ps_reg[9]_143   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_144  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_144  | soc_control_unity/FSM_onehot_ps_reg[9]_145   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_146  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_146  | soc_control_unity/FSM_onehot_ps_reg[9]_147   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_148  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_148  | soc_control_unity/FSM_onehot_ps_reg[9]_149   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_150  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_536  | soc_control_unity/FSM_onehot_ps_reg[9]_537   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_152  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_152  | soc_control_unity/FSM_onehot_ps_reg[9]_153   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_154  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_154  | soc_control_unity/FSM_onehot_ps_reg[9]_155   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_156  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_156  | soc_control_unity/FSM_onehot_ps_reg[9]_157   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_158  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_158  | soc_control_unity/FSM_onehot_ps_reg[9]_159   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_160  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_160  | soc_control_unity/FSM_onehot_ps_reg[9]_161   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_162  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_162  | soc_control_unity/FSM_onehot_ps_reg[9]_163   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_164  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_164  | soc_control_unity/FSM_onehot_ps_reg[9]_165   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_466  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_452  | soc_control_unity/FSM_onehot_ps_reg[9]_453   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_454  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_454  | soc_control_unity/FSM_onehot_ps_reg[9]_455   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_456  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_456  | soc_control_unity/FSM_onehot_ps_reg[9]_457   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_458  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_458  | soc_control_unity/FSM_onehot_ps_reg[9]_459   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_46   |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_46   | soc_control_unity/FSM_onehot_ps_reg[9]_47    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_460  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_460  | soc_control_unity/FSM_onehot_ps_reg[9]_461   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_462  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_462  | soc_control_unity/FSM_onehot_ps_reg[9]_463   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_464  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_464  | soc_control_unity/FSM_onehot_ps_reg[9]_465   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_452  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_466  | soc_control_unity/FSM_onehot_ps_reg[9]_467   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_468  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_468  | soc_control_unity/FSM_onehot_ps_reg[9]_469   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_470  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_470  | soc_control_unity/FSM_onehot_ps_reg[9]_471   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_472  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_472  | soc_control_unity/FSM_onehot_ps_reg[9]_473   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_474  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_474  | soc_control_unity/FSM_onehot_ps_reg[9]_475   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_476  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_476  | soc_control_unity/FSM_onehot_ps_reg[9]_477   |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_478  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_478  | soc_control_unity/FSM_onehot_ps_reg[9]_479   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_48   |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_48   | soc_control_unity/FSM_onehot_ps_reg[9]_49    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_438  | soc_control_unity/FSM_onehot_ps_reg[9]_439   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_424  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_424  | soc_control_unity/FSM_onehot_ps_reg[9]_425   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_426  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_426  | soc_control_unity/FSM_onehot_ps_reg[9]_427   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_428  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_428  | soc_control_unity/FSM_onehot_ps_reg[9]_429   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_430  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_430  | soc_control_unity/FSM_onehot_ps_reg[9]_431   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_432  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_432  | soc_control_unity/FSM_onehot_ps_reg[9]_433   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_434  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_434  | soc_control_unity/FSM_onehot_ps_reg[9]_435   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_436  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_436  | soc_control_unity/FSM_onehot_ps_reg[9]_437   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_438  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_480  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_44   |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_44   | soc_control_unity/FSM_onehot_ps_reg[9]_45    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_440  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_440  | soc_control_unity/FSM_onehot_ps_reg[9]_441   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_442  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_442  | soc_control_unity/FSM_onehot_ps_reg[9]_443   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_444  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_444  | soc_control_unity/FSM_onehot_ps_reg[9]_445   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_446  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_446  | soc_control_unity/FSM_onehot_ps_reg[9]_447   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_448  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_448  | soc_control_unity/FSM_onehot_ps_reg[9]_449   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_450  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_450  | soc_control_unity/FSM_onehot_ps_reg[9]_451   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_520  | soc_control_unity/FSM_onehot_ps_reg[9]_521   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_508  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_508  | soc_control_unity/FSM_onehot_ps_reg[9]_509   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_510  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_510  | soc_control_unity/FSM_onehot_ps_reg[9]_511   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_512  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_512  | soc_control_unity/FSM_onehot_ps_reg[9]_513   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_514  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_514  | soc_control_unity/FSM_onehot_ps_reg[9]_515   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_516  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_516  | soc_control_unity/FSM_onehot_ps_reg[9]_517   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_518  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_518  | soc_control_unity/FSM_onehot_ps_reg[9]_519   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_52   |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_52   | soc_control_unity/FSM_onehot_ps_reg[9]_53    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_520  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_506  | soc_control_unity/FSM_onehot_ps_reg[9]_507   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_522  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_522  | soc_control_unity/FSM_onehot_ps_reg[9]_523   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_524  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_524  | soc_control_unity/FSM_onehot_ps_reg[9]_525   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_526  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_526  | soc_control_unity/FSM_onehot_ps_reg[9]_527   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_528  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_528  | soc_control_unity/FSM_onehot_ps_reg[9]_529   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_530  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_530  | soc_control_unity/FSM_onehot_ps_reg[9]_531   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_532  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_532  | soc_control_unity/FSM_onehot_ps_reg[9]_533   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_534  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_534  | soc_control_unity/FSM_onehot_ps_reg[9]_535   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_536  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_496  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_480  | soc_control_unity/FSM_onehot_ps_reg[9]_481   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_482  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_482  | soc_control_unity/FSM_onehot_ps_reg[9]_483   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_484  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_484  | soc_control_unity/FSM_onehot_ps_reg[9]_485   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_486  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_486  | soc_control_unity/FSM_onehot_ps_reg[9]_487   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_488  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_488  | soc_control_unity/FSM_onehot_ps_reg[9]_489   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_490  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_490  | soc_control_unity/FSM_onehot_ps_reg[9]_491   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_492  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_492  | soc_control_unity/FSM_onehot_ps_reg[9]_493   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_494  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_494  | soc_control_unity/FSM_onehot_ps_reg[9]_495   |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_312  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_496  | soc_control_unity/FSM_onehot_ps_reg[9]_497   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_498  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_498  | soc_control_unity/FSM_onehot_ps_reg[9]_499   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_5    |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_5    | soc_control_unity/FSM_onehot_ps_reg[9]_15    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_50   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_50   | soc_control_unity/FSM_onehot_ps_reg[9]_51    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_500  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_500  | soc_control_unity/FSM_onehot_ps_reg[9]_501   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_502  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_502  | soc_control_unity/FSM_onehot_ps_reg[9]_503   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_504  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_504  | soc_control_unity/FSM_onehot_ps_reg[9]_505   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_506  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_354  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_34   | soc_control_unity/FSM_onehot_ps_reg[9]_35    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_340  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_340  | soc_control_unity/FSM_onehot_ps_reg[9]_341   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_342  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_342  | soc_control_unity/FSM_onehot_ps_reg[9]_343   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_344  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_344  | soc_control_unity/FSM_onehot_ps_reg[9]_345   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_346  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_346  | soc_control_unity/FSM_onehot_ps_reg[9]_347   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_348  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_348  | soc_control_unity/FSM_onehot_ps_reg[9]_349   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_350  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_350  | soc_control_unity/FSM_onehot_ps_reg[9]_351   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_352  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_352  | soc_control_unity/FSM_onehot_ps_reg[9]_353   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_34   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_354  | soc_control_unity/FSM_onehot_ps_reg[9]_355   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_356  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_356  | soc_control_unity/FSM_onehot_ps_reg[9]_357   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_358  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_358  | soc_control_unity/FSM_onehot_ps_reg[9]_359   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_36   |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_36   | soc_control_unity/FSM_onehot_ps_reg[9]_37    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_360  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_360  | soc_control_unity/FSM_onehot_ps_reg[9]_361   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_362  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_362  | soc_control_unity/FSM_onehot_ps_reg[9]_363   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_364  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_364  | soc_control_unity/FSM_onehot_ps_reg[9]_365   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_366  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_366  | soc_control_unity/FSM_onehot_ps_reg[9]_367   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_324  | soc_control_unity/FSM_onehot_ps_reg[9]_325   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_310  | soc_control_unity/FSM_onehot_ps_reg[9]_311   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_312  | soc_control_unity/FSM_onehot_ps_reg[9]_313   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_314  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_314  | soc_control_unity/FSM_onehot_ps_reg[9]_315   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_316  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_316  | soc_control_unity/FSM_onehot_ps_reg[9]_317   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_318  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_318  | soc_control_unity/FSM_onehot_ps_reg[9]_319   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_32   |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_32   | soc_control_unity/FSM_onehot_ps_reg[9]_33    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_320  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_320  | soc_control_unity/FSM_onehot_ps_reg[9]_321   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_322  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_322  | soc_control_unity/FSM_onehot_ps_reg[9]_323   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_324  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_422  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_326  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_326  | soc_control_unity/FSM_onehot_ps_reg[9]_327   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_328  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_328  | soc_control_unity/FSM_onehot_ps_reg[9]_329   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_330  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_330  | soc_control_unity/FSM_onehot_ps_reg[9]_331   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_332  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_332  | soc_control_unity/FSM_onehot_ps_reg[9]_333   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_334  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_334  | soc_control_unity/FSM_onehot_ps_reg[9]_335   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_336  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_336  | soc_control_unity/FSM_onehot_ps_reg[9]_337   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_338  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_338  | soc_control_unity/FSM_onehot_ps_reg[9]_339   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_408  | soc_control_unity/FSM_onehot_ps_reg[9]_409   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_398  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_398  | soc_control_unity/FSM_onehot_ps_reg[9]_399   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_4    |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_4    | soc_control_unity/FSM_onehot_ps_reg[9]_14    |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_40   |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_40   | soc_control_unity/FSM_onehot_ps_reg[9]_41    |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_400  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_400  | soc_control_unity/FSM_onehot_ps_reg[9]_401   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_402  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_402  | soc_control_unity/FSM_onehot_ps_reg[9]_403   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_404  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_404  | soc_control_unity/FSM_onehot_ps_reg[9]_405   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_406  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_406  | soc_control_unity/FSM_onehot_ps_reg[9]_407   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_408  |                                              |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_368  | soc_control_unity/FSM_onehot_ps_reg[9]_369   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_410  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_410  | soc_control_unity/FSM_onehot_ps_reg[9]_411   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_412  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_412  | soc_control_unity/FSM_onehot_ps_reg[9]_413   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_414  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_414  | soc_control_unity/FSM_onehot_ps_reg[9]_415   |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_416  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_416  | soc_control_unity/FSM_onehot_ps_reg[9]_417   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_418  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_418  | soc_control_unity/FSM_onehot_ps_reg[9]_419   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_42   |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_42   | soc_control_unity/FSM_onehot_ps_reg[9]_43    |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_420  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_420  | soc_control_unity/FSM_onehot_ps_reg[9]_421   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_422  | soc_control_unity/FSM_onehot_ps_reg[9]_423   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_396  |                                              |                4 |              7 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_368  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_370  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_370  | soc_control_unity/FSM_onehot_ps_reg[9]_371   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_372  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_372  | soc_control_unity/FSM_onehot_ps_reg[9]_373   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_374  |                                              |                6 |              7 |         1.17 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_374  | soc_control_unity/FSM_onehot_ps_reg[9]_375   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_376  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_376  | soc_control_unity/FSM_onehot_ps_reg[9]_377   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_378  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_378  | soc_control_unity/FSM_onehot_ps_reg[9]_379   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_38   |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_38   | soc_control_unity/FSM_onehot_ps_reg[9]_39    |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_380  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_380  | soc_control_unity/FSM_onehot_ps_reg[9]_381   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_382  | soc_control_unity/FSM_onehot_ps_reg[9]_383   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_396  | soc_control_unity/FSM_onehot_ps_reg[9]_397   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_394  | soc_control_unity/FSM_onehot_ps_reg[9]_395   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_394  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_392  | soc_control_unity/FSM_onehot_ps_reg[9]_393   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_392  |                                              |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_390  | soc_control_unity/FSM_onehot_ps_reg[9]_391   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_390  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_388  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_386  | soc_control_unity/FSM_onehot_ps_reg[9]_387   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_386  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_384  | soc_control_unity/FSM_onehot_ps_reg[9]_385   |                1 |              7 |         7.00 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_384  |                                              |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_382  |                                              |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/FSM_onehot_ps_reg[9]_388  | soc_control_unity/FSM_onehot_ps_reg[9]_389   |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG |                                             | rst_IBUF                                     |                3 |              9 |         3.00 |
+|  clk_IBUF_BUFG | soc_control_unity/IR/Q_data_reg[9]_1[0]     | rst_IBUF                                     |                7 |             14 |         2.00 |
+|  clk_IBUF_BUFG | soc_control_unity/IR/Q_data_reg[9]_4[0]     | rst_IBUF                                     |                6 |             14 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/IR/Q_data_reg[9]_2[0]     | rst_IBUF                                     |                9 |             14 |         1.56 |
+|  clk_IBUF_BUFG | soc_control_unity/IR/Q_data_reg[9]_3[0]     | rst_IBUF                                     |                8 |             14 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/IR/Q_data_reg[9]_6[0]     | rst_IBUF                                     |                5 |             14 |         2.80 |
+|  clk_IBUF_BUFG | soc_control_unity/IR/Q_data_reg[9]_5[0]     | rst_IBUF                                     |                6 |             14 |         2.33 |
+|  clk_IBUF_BUFG | soc_control_unity/IR/E[0]                   | rst_IBUF                                     |                7 |             14 |         2.00 |
+|  clk_IBUF_BUFG | soc_control_unity/IR/Q_data_reg[9]_0[0]     | rst_IBUF                                     |                8 |             14 |         1.75 |
+|  clk_IBUF_BUFG | soc_control_unity/fsm/Q[3]                  | rst_IBUF                                     |                4 |             16 |         4.00 |
+|  clk_IBUF_BUFG | soc_control_unity/fsm/Q[0]                  | rst_IBUF                                     |               10 |             27 |         2.70 |
++----------------+---------------------------------------------+----------------------------------------------+------------------+----------------+--------------+
+
+

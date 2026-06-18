@@ -1,0 +1,659 @@
+$date
+   Mon Apr 13 22:56:12 2026
+$end
+
+$version
+  2024.2.0
+  $dumpfile ("waveform_FSM.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module tb_fsm $end
+$var reg 16 ! IR [15:0] $end
+$var reg 1 " clk $end
+$var reg 1 # rst $end
+$var wire 1 $ ROM_en_w $end
+$var wire 1 % PC_clr_w $end
+$var wire 1 & PC_inc_w $end
+$var wire 1 ' IR_load_w $end
+$var wire 16 ( Immed_w [15:0] $end
+$var wire 1 ) RAM_sel_w $end
+$var wire 1 * RAM_we_w $end
+$var wire 2 + RF_sel_w [1:0] $end
+$var wire 3 , Rd_sel_w [2:0] $end
+$var wire 1 - Rd_wr_w $end
+$var wire 3 . Rm_sel_w [2:0] $end
+$var wire 3 / Rn_sel_w [2:0] $end
+$var wire 4 0 ula_op_w [3:0] $end
+$var wire 16 1 Rm_out_w [15:0] $end
+$var wire 16 2 Rn_out_w [15:0] $end
+$var wire 16 3 R0_out_w [15:0] $end
+$var wire 16 4 R1_out_w [15:0] $end
+$var wire 16 5 R2_out_w [15:0] $end
+$var wire 16 6 R3_out_w [15:0] $end
+$var wire 16 7 R4_out_w [15:0] $end
+$var wire 16 8 R5_out_w [15:0] $end
+$var wire 16 9 R6_out_w [15:0] $end
+$var wire 16 : R7_out_w [15:0] $end
+$var wire 16 ; dout_w [15:0] $end
+$scope module DUT $end
+$var wire 1 < clk $end
+$var wire 1 = rst $end
+$var wire 16 > IR_data [15:0] $end
+$var wire 1 $ ROM_en $end
+$var wire 1 % PC_clr $end
+$var wire 1 & PC_inc $end
+$var wire 1 ' IR_load $end
+$var wire 16 ( Immed [15:0] $end
+$var wire 1 ) RAM_sel $end
+$var wire 1 * RAM_we $end
+$var wire 2 + RF_sel [1:0] $end
+$var wire 3 , Rd_sel [2:0] $end
+$var wire 1 - Rd_wr $end
+$var wire 3 . Rm_sel [2:0] $end
+$var wire 3 / Rn_sel [2:0] $end
+$var wire 4 0 ula_op [3:0] $end
+$var reg 4 ? ps [3:0] $end
+$var reg 4 @ ns [3:0] $end
+$var reg 1 A ROM_en_r $end
+$var reg 1 B PC_clr_r $end
+$var reg 1 C PC_inc_r $end
+$var reg 1 D IR_load_r $end
+$var reg 16 E Immed_r [15:0] $end
+$var reg 1 F RAM_sel_r $end
+$var reg 1 G RAM_we_r $end
+$var reg 2 H RF_sel_r [1:0] $end
+$var reg 3 I Rd_sel_r [2:0] $end
+$var reg 1 J Rd_wr_r $end
+$var reg 3 K Rm_sel_r [2:0] $end
+$var reg 3 L Rn_sel_r [2:0] $end
+$var reg 4 M ula_op_r [3:0] $end
+$upscope $end
+$scope module datapath_m $end
+$var wire 3 , Rd_sel [2:0] $end
+$var wire 2 + Rf_sel [1:0] $end
+$var wire 1 - Rd_wr $end
+$var wire 3 . Rm_sel [2:0] $end
+$var wire 3 / Rn_sel [2:0] $end
+$var wire 16 ; dout [15:0] $end
+$var wire 16 ( immed [15:0] $end
+$var wire 4 0 ula_op [3:0] $end
+$var wire 1 N clk $end
+$var wire 1 O rst $end
+$var wire 16 1 Rm_out [15:0] $end
+$var wire 16 2 Rn_out [15:0] $end
+$var wire 16 3 R0_out [15:0] $end
+$var wire 16 4 R1_out [15:0] $end
+$var wire 16 5 R2_out [15:0] $end
+$var wire 16 6 R3_out [15:0] $end
+$var wire 16 7 R4_out [15:0] $end
+$var wire 16 8 R5_out [15:0] $end
+$var wire 16 9 R6_out [15:0] $end
+$var wire 16 : R7_out [15:0] $end
+$var wire 16 P R0_w [15:0] $end
+$var wire 16 Q R1_w [15:0] $end
+$var wire 16 R R2_w [15:0] $end
+$var wire 16 S R3_w [15:0] $end
+$var wire 16 T R4_w [15:0] $end
+$var wire 16 U R5_w [15:0] $end
+$var wire 16 V R6_w [15:0] $end
+$var wire 16 W R7_w [15:0] $end
+$var wire 16 X saida_mux [15:0] $end
+$var wire 16 Y ula_q_out [15:0] $end
+$var wire 16 Z rf_rm_out [15:0] $end
+$var wire 16 [ rf_rn_out [15:0] $end
+$scope module mux_rf $end
+$var wire 16 Z I0 [15:0] $end
+$var wire 16 ; I1 [15:0] $end
+$var wire 16 ( I2 [15:0] $end
+$var wire 16 Y I3 [15:0] $end
+$var wire 2 + sel [1:0] $end
+$var reg 16 \ O0 [15:0] $end
+$upscope $end
+$scope module register_f $end
+$var wire 1 N clk $end
+$var wire 1 O rst $end
+$var wire 1 - Rd_wr $end
+$var wire 3 , Rd_sel [2:0] $end
+$var wire 3 . Rm_sel [2:0] $end
+$var wire 3 / Rn_sel [2:0] $end
+$var wire 16 X Rd [15:0] $end
+$var wire 16 Z Rm [15:0] $end
+$var wire 16 [ Rn [15:0] $end
+$var wire 16 P R0 [15:0] $end
+$var wire 16 Q R1 [15:0] $end
+$var wire 16 R R2 [15:0] $end
+$var wire 16 S R3 [15:0] $end
+$var wire 16 T R4 [15:0] $end
+$var wire 16 U R5 [15:0] $end
+$var wire 16 V R6 [15:0] $end
+$var wire 16 W R7 [15:0] $end
+$var integer 32 ] i [31:0] $end
+$upscope $end
+$scope module _ula $end
+$var wire 16 Z A [15:0] $end
+$var wire 16 [ B [15:0] $end
+$var wire 4 0 op [3:0] $end
+$var reg 16 ^ Q [15:0] $end
+$var wire 32 _ s_mul [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+b0 !
+0"
+1#
+0$
+1%
+0&
+0'
+b0 (
+0)
+0*
+b0 +
+b0 ,
+0-
+b0 .
+b0 /
+b0 0
+bx 1
+bx 2
+bx 3
+bx 4
+bx 5
+bx 6
+bx 7
+bx 8
+bx 9
+bx :
+b0 ;
+0<
+1=
+b0 >
+b0 ?
+b1 @
+0A
+1B
+0C
+0D
+b0 E
+0F
+0G
+b0 H
+b0 I
+0J
+b0 K
+b0 L
+b0 M
+0N
+1O
+bx P
+bx Q
+bx R
+bx S
+bx T
+bx U
+bx V
+bx W
+b0 X
+b0 Y
+bx Z
+bx [
+b0 \
+bx ]
+b0 ^
+bx _
+$end
+
+#5000
+1"
+b0 1
+b0 2
+b0 3
+b0 4
+b0 5
+b0 6
+b0 7
+b0 8
+b0 9
+b0 :
+1<
+1N
+b0 P
+b0 Q
+b0 R
+b0 S
+b0 T
+b0 U
+b0 V
+b0 W
+b0 Z
+b0 [
+b1000 ]
+b0 _
+
+#10000
+0"
+0<
+0N
+
+#15000
+1"
+1<
+1N
+b1000 ]
+
+#16000
+0#
+0=
+0O
+
+#20000
+0"
+0<
+0N
+
+#25000
+1"
+1$
+0%
+1&
+1'
+1<
+b1 ?
+b10 @
+1A
+0B
+1C
+1D
+1N
+
+#30000
+0"
+0<
+0N
+
+#35000
+1"
+0$
+0&
+0'
+1<
+b10 ?
+b11 @
+0A
+0C
+0D
+1N
+
+#40000
+b1100000000101 !
+0"
+0<
+b1100000000101 >
+b101 @
+0N
+
+#45000
+1"
+b101 (
+b10 +
+1-
+1<
+b101 ?
+b1 @
+b101 E
+b10 H
+1J
+1N
+b101 X
+b101 \
+
+#50000
+0"
+0<
+0N
+
+#55000
+1"
+1$
+1&
+1'
+b0 (
+b0 +
+0-
+b101 1
+b101 2
+b101 3
+1<
+b1 ?
+b10 @
+1A
+1C
+1D
+b0 E
+b0 H
+0J
+1N
+b101 P
+b101 Z
+b101 [
+b11001 _
+
+#60000
+0"
+0<
+0N
+
+#65000
+1"
+0$
+0&
+0'
+1<
+b10 ?
+b101 @
+0A
+0C
+0D
+1N
+
+#70000
+0"
+0<
+0N
+
+#75000
+1"
+b101 (
+b10 +
+1-
+1<
+b101 ?
+b1 @
+b101 E
+b10 H
+1J
+1N
+
+#80000
+0"
+0<
+0N
+
+#85000
+1"
+1$
+1&
+1'
+b0 (
+b0 +
+0-
+1<
+b1 ?
+b10 @
+1A
+1C
+1D
+b0 E
+b0 H
+0J
+1N
+
+#90000
+b1100100001001 !
+0"
+0<
+b1100100001001 >
+1A
+1C
+1D
+0N
+
+#95000
+1"
+0$
+0&
+0'
+1<
+b10 ?
+b101 @
+0A
+0C
+0D
+1N
+
+#100000
+0"
+0<
+0N
+
+#105000
+1"
+b1001 (
+b10 +
+b1 ,
+1-
+1<
+b101 ?
+b1 @
+b1001 E
+b10 H
+b1 I
+1J
+1N
+b1001 X
+b1001 \
+
+#110000
+0"
+0<
+0N
+
+#115000
+1"
+1$
+1&
+1'
+b0 (
+b0 +
+b0 ,
+0-
+b1001 4
+1<
+b1 ?
+b10 @
+1A
+1C
+1D
+b0 E
+b0 H
+b0 I
+0J
+1N
+b1001 Q
+b101 X
+b101 \
+
+#120000
+0"
+0<
+0N
+
+#125000
+1"
+0$
+0&
+0'
+1<
+b10 ?
+b101 @
+0A
+0C
+0D
+1N
+
+#130000
+0"
+0<
+0N
+
+#135000
+1"
+b1001 (
+b10 +
+b1 ,
+1-
+1<
+b101 ?
+b1 @
+b1001 E
+b10 H
+b1 I
+1J
+1N
+b1001 X
+b1001 \
+
+#140000
+b100001000000100 !
+0"
+b0 (
+b0 +
+b10 ,
+0<
+b100001000000100 >
+b0 E
+b0 H
+b10 I
+1J
+0N
+b101 X
+b101 \
+
+#145000
+1"
+1$
+1&
+1'
+b0 ,
+0-
+b101 5
+1<
+b1 ?
+b10 @
+1A
+1C
+1D
+b0 I
+0J
+1N
+b101 R
+
+#150000
+0"
+0<
+0N
+
+#155000
+1"
+0$
+0&
+0'
+1<
+b10 ?
+b1000 @
+0A
+0C
+0D
+1N
+
+#160000
+0"
+0<
+0N
+
+#165000
+1"
+b11 +
+b10 ,
+1-
+b1 /
+b100 0
+b1001 2
+1<
+b1000 ?
+b1 @
+b11 H
+b10 I
+1J
+b1 L
+b100 M
+1N
+b1110 X
+b1110 Y
+b1001 [
+b1110 \
+b1110 ^
+b101101 _
+
+#170000
+0"
+0<
+0N
+
+#175000
+1"
+1$
+1&
+1'
+b0 +
+b0 ,
+0-
+b0 /
+b0 0
+b101 2
+b1110 5
+1<
+b1 ?
+b10 @
+1A
+1C
+1D
+b0 H
+b0 I
+0J
+b0 L
+b0 M
+1N
+b1110 R
+b101 X
+b0 Y
+b101 [
+b101 \
+b0 ^
+b11001 _
+
+#180000
+0"
+0<
+0N
+
+#185000
+1"
+0$
+0&
+0'
+1<
+b10 ?
+b1000 @
+0A
+0C
+0D
+1N

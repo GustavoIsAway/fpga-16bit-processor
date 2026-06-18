@@ -1,0 +1,17 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:55
+/home/gustavojr/projeto_testes/trabalho_final.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sim_1/new/tb_soc.v,1780417840,verilog,,,,tb_soc,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/FSM.v,1780417240,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/control_unity.v,,FSM,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/mux_2x1.v,1779692270,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/mux_4x1.v,,mux_2x1,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/mux_4x1.v,1774972793,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/ram.v,,mux_4x1,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/register_file.v,1776124797,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/rom.v,,register_file,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/ula.v,1779807060,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sim_1/new/tb_soc.v,,ula,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/control_unity.v,1780416594,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/datapath.v,,control_unity,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/datapath.v,1779806592,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/flip_flop_d.v,,datapath,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/flip_flop_d.v,1779692077,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/mux_2x1.v,,flip_flop_d,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/ram.v,1780423060,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/register_file.v,,ram,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/rom.v,1780419582,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/soc.v,,rom,,,,,,,,
+/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/new/soc.v,1780425427,verilog,,/home/gustavojr/projeto_testes/trabalho_final.srcs/sources_1/imports/Downloads/ula.v,,soc,,,,,,,,
